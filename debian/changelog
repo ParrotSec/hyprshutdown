@@ -1,3 +1,10 @@
+hyprshutdown (0.1.2-1parrot3) echo; urgency=medium
+
+  * Rebuild against hyprtoolkit 0.6.0 (libhyprtoolkit6), require
+    libhyprtoolkit-dev >= 0.6.0, and keep the runtime dependency fix.
+
+ -- Lorenzo "Palinuro" Faletra <palinuro@parrotsec.org>  Tue, 01 Dec 2026 16:53:41 +0100
+
 hyprshutdown (0.1.2-1parrot2) echo; urgency=medium
 
   * Add the missing Depends field.

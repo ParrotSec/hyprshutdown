@@ -7,7 +7,7 @@ Build-Depends:
  cmake,
  libdrm-dev,
  libglaze-dev (>= 6.1.0),
- libhyprtoolkit-dev,
+ libhyprtoolkit-dev (>= 0.6.0),
  libhyprutils-dev (>= 0.11.0),
  libpixman-1-dev,
 Standards-Version: 4.7.2
